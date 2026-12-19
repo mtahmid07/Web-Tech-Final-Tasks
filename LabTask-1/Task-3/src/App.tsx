@@ -10,7 +10,6 @@ import { StudentContext } from './StudentContext'
 export default function App() {
     let { loading, visibleStudents } = useContext(StudentContext)
 
-    // browser tab title follows the number of displayed students
     useEffect(() => {
         if (loading) {
             document.title = "Dashboard — Loading..."
